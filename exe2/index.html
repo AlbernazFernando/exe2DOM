@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade DOM Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Manipulação do DOM</h1>
+
+        <section class="secao">
+            <h2>Contador</h2>
+            <button id="btnIncrementar">Incrementar</button>
+            <button id="btnDecrementar">Decrementar</button>
+            <span>Cliques: <strong id="valorContador">0</strong></span>
+        </section>
+
+        <section class="secao">
+            <h2>Mensagem</h2>
+            <input type="text" id="campoTexto" placeholder="Digite algo e tecle Enter">
+            <p>Caracteres (sem espaços): <strong id="contagemCaracteres">0</strong></p>
+        </section>
+
+        <section class="secao">
+            <h2>Inserir Listas</h2>
+            <select id="tipoLista">
+                <option value="ul">Lista não ordenada (bolinhas)</option>
+                <option value="ol">Lista ordenada (números)</option>
+            </select>
+            <button id="btnAdicionarLista">Adicionar Lista</button>
+        </section>
+
+        <section class="resultado" id="areaConteudo">
+            </section>
+
+        <button id="btnReset" class="reset">Resetar Tudo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
